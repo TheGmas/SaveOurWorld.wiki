@@ -1,0 +1,22 @@
+# Welcome to the GreenGame wiki. 
+This wiki will include all of the elements of our development resources. Please be careful when using GitHub, look at tutorials on YouTube before you make a decision to change something on the project. 
+Write a brief description of your changes/imports you make for everyone to understand and for the admin, **Sam** to accept your changes into the project.
+
+## Group Roles
+- (Engineer) **Sam**: Programming & Game Design on Unity.
+- (Developer) **Natalie**: UI & UX Design.
+- (Artist/Developer) **Kyle**: 3D Modelling on Blender and Game Design on Unity.
+- (Artist) **Zarin**: Sound Design.
+
+## Gantt Chart
+The chart will help us keep on track with our schedule and tasks to do. Even if this chart is on Trello, I do think it's still wise enough to have it on both sites.
+
+- https://docs.google.com/spreadsheets/d/1LTOn2mXvd3MrJ8CucIc3WYEwO__LPRkjl1sPBQiu41I/edit?usp=sharing
+
+## Storyboards
+These storyboards show a core gameplay overview when the player wins the game, and when the player loses the game. Although, as the game focuses on a survival RTS style, it's unlikely there will be a win state implemented, that will have to be seen on the production phase.
+
+- Victory Core: https://drive.google.com/file/d/0B83Qd7KS2XF8c29UTVBvdkxWTW1kUkppdWZ6cnE1M2ZGbVdZ/view?usp=sharing
+(By **Zarin**)
+- Game Over Core: https://drive.google.com/file/d/0B83Qd7KS2XF8N04wVDc2YWFmb0pFTVlPT2Uxd0p3Z3Bnc0U4/view?usp=sharing
+(By **Kyle**)
