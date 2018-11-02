@@ -20,3 +20,5 @@ These storyboards show a core gameplay overview when the player wins the game, a
 (By **Zarin**)
 - Game Over Core: https://drive.google.com/file/d/0B83Qd7KS2XF8N04wVDc2YWFmb0pFTVlPT2Uxd0p3Z3Bnc0U4/view?usp=sharing
 (By **Kyle**)
+
+## Requirements
