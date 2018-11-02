@@ -4,8 +4,8 @@ Write a brief description of your changes/imports you make for everyone to under
 
 ## Group Roles
 - (Engineer) **Sam**: Programming & Game Design on Unity.
-- (Developer) **Natalie**: UI & UX Design.
-- (Artist/Developer) **Kyle**: 3D Modelling on Blender and Game Design on Unity.
+- (Designer) **Natalie**: UI & UX Design.
+- (Artist/Designer) **Kyle**: 3D Modelling on Blender and Game Design on Unity.
 - (Artist) **Zarin**: Sound Design.
 
 ## Gantt Chart
