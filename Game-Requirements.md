@@ -1,5 +1,13 @@
 Functional and non-functional requirements using the MoSCoW technique.
 
+## Game Mechanics
+- Temperature: When the earth gets warmer, the temperature will rise. This is caused by more factories and cities being built. To reduce the heat, the player will need to have more trees and energy.
+- Energy: It will be used for powering the city.
+- Money: It will be used for spending products to increase the scale of the city.
+- Extreme Events: Heavy Wind, Rain or Sandstorms will be caused if the temperature is too high. This will be caused by Climate Change.
+- Sea Level Rises - If the ocean of the sea rises higher, it will cause a flood on the city.
+- Random Fire - Too much energy would cause the trees to be on fire.
+
 ## User Interface
 - Temperature Bar: A thermometer that displays on screen during gameplay.
 - Inventory Screen: Shows the player their progress and how much resources income they have. This can be money, energy, people and so on.
