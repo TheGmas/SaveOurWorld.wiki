@@ -1,42 +1,42 @@
 Functional and non-functional requirements using the MoSCoW technique.
 
 ## Game Mechanics
-- (M) Temperature: When the earth gets warmer, the temperature will rise. This is caused by more factories and cities being built. To reduce the heat, the player will need to have more trees and energy.
-- (M) Energy: It will be used for powering the city.
-- (M) Money: It will be used for spending products to increase the scale of the city.
-- (S) Random Fire - Too much energy would cause the trees to be on fire.
-- (C) Extreme Events: Heavy Wind, Rain or Sandstorms will be caused if the temperature is too high. This will be caused by Climate Change.
-- (C) Sea Level Rises - If the ocean of the sea rises higher, it will cause a flood on the city.
+- (M) _Temperature_: When the earth gets warmer, the temperature will rise. This is caused by more factories and cities being built. To reduce the heat, the player will need to have more trees and energy.
+- (M) _Energy_: It will be used for powering the city.
+- (M) _Money_: It will be used for spending products to increase the scale of the city.
+- (S) _Random Fire_ - Too much energy would cause the trees to be on fire.
+- (C) _Extreme Events_: Heavy Wind, Rain or Sandstorms will be caused if the temperature is too high. This will be caused by Climate Change.
+- (C) _Sea Level Rises_ - If the ocean of the sea rises higher, it will cause a flood on the city.
 
 ## User Interface
-- (M) Temperature Bar: A thermometer that displays on screen during gameplay.
-- (M) Inventory Screen: Shows the player their progress and how much resources income they have. This can be money, energy, people and so on.
-- (M) Options to Buy screen: The player can purchase additional buildings or wind turbines/solar panels to improve the environment.
-- (M) Main Menu screen: Displays new game, load game, options/settings and credit.
-- (M) End Game screen: If the temperature becomes too high, then it will be game over for the player as the world explodes.
-- (S) Logo design: The world splits in half. One side on fire or dying while the other side is green and healthy.
+- (M) _Temperature Bar_: A thermometer that displays on screen during gameplay.
+- (M) _Inventory Screen_: Shows the player their progress and how much resources income they have. This can be money, energy, people and so on.
+- (M) _Options to Buy screen_: The player can purchase additional buildings or wind turbines/solar panels to improve the environment.
+- (M) _Main Menu screen_: Displays new game, load game, options/settings and credit.
+- (M) _End Game screen_: If the temperature becomes too high, then it will be game over for the player as the world explodes.
+- (S) _Logo design_: The world splits in half. One side on fire or dying while the other side is green and healthy.
 
 ## 3D Models
-- (M) Solar Panels
-- (S) Wind Turbines
-- (M) Trees
-- (M) Small Stores
-- (M) Big Supermarket
-- (M) Factories
-- (C) School
-- (M) Houses
-- (S) Apartments
-- (C) Office Buildings
-- (S) Civilians
-- (C) Cars
+- (M) _Solar Panels_: It will gain energy from the sun for the player to use.
+- (M) _Trees_: Helps reduce the temperature from heating up. Blocks space to expand the city.
+- (M) _Small Stores_: Gives small money income, but consumes energy as well.
+- (M) _Big Supermarket_: Provides a large amount of money income, however, greatly consumes energy and increase heat temperature.
+- (M) _Factories_: 
+- (M) _Houses_: Produces small money income as well as increasing people. Requires energy and cost land-space.
+- (S) _Wind Turbines_
+- (S) _Apartments_: Offers a large amount of money income and population but dramatically uses a lot of energy and increase temperature.
+- (S) _Civilians_
+- (C) _Office Buildings_
+- (C) _School/College/University_: Allows the player to level up to the next stage to use new buildings/products in their city
+- (C) _Cars_
 
 ## Sound Effects
-- (M) Factories: Loud noise sounding mechanical and lots of smoke to indicate the factory running at full capacity.
-- (M) Alert: For rising temperature or other consequences. Alarm sound used to indicate something in the world being unbalanced.
-- (S) Explosion: Most likely to be used for the world being destroyed.
-- (S) Money/Resources: A little ding noise to indicate the player gaining money/resources everytime they reduce CO2.
-- (C) Wind: Ambient noise to make the world feel more alive.
+- (M) _Factories_: Loud noise sounding mechanical and lots of smoke to indicate the factory running at full capacity.
+- (M) _Alert_: For rising temperature or other consequences. Alarm sound used to indicate something in the world being unbalanced.
+- (S) _Explosion_: Most likely to be used for the world being destroyed.
+- (S) _Money/Resources_: A little ding noise to indicate the player gaining money/resources everytime they reduce CO2.
+- (C) _Wind_: Ambient noise to make the world feel more alive.
 
 ## Music
-- (S) Introduction: The music at the Menu screen as the opening theme of the game.
-- (S) Main Music: It will be a calm and atmospheric music to match the surroundings. This will make the game feel more casual and chilling towards the audience.
+- (S) _Introduction_: The music at the Menu screen as the opening theme of the game.
+- (S) _Main Music_: It will be a calm and atmospheric music to match the surroundings. This will make the game feel more casual and chilling towards the audience.
