@@ -25,4 +25,10 @@ Functional and non-functional requirements using the MoSCoW technique.
 ## Sound Effects
 - Factories: Loud noise sounding mechanical and lots of smoke to indicate the factory running at full capacity.
 - Alert: For rising temperature or other consequences. Alarm sound used to indicate something in the world being unbalanced.
-- Wind: Abmient noise to make the world feel more alive.
+- Wind: Ambient noise to make the world feel more alive.
+- Explosion: Most likely to be used for the world being destroyed.
+- Money/Resources: A little ding noise to indicate the player gaining money/resources everytime they reduce CO2.
+
+## Music
+- Introduction: The music at the Menu screen as the opening theme of the game.
+- Main Music: It will be a calm and atmospheric music to match the surroundings. This will make the game feel more casual and chilling towards the audience.
