@@ -1,4 +1,4 @@
-# Welcome to the GreenGame wiki. 
+# Welcome to the Save Our World wiki. 
 This wiki will include all of the elements of our development resources. Please be careful when using GitHub, look at tutorials on YouTube before you make a decision to change something on the project. 
 Write a brief description of your changes/imports you make for everyone to understand and for the admin, **Sam** to accept your changes into the project.
 
