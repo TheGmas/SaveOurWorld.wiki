@@ -1,11 +1,13 @@
 Functional and non-functional requirements using the MoSCoW technique.
 
-## Game Mechanics
+## Game Mechanics 
+- (M) _Road Building_: Make tiles of roads for the structures to be connected.
 - (M) _Building Structures_: When the player opens his/her buy screen, he or she will be able to select one of the structures which would automatically attach to the mouse cursor. The player can only drop the structure if the location is suitable for it. If the LMB has been pressed, the structure would drop/spawn on the location that the cursor was facing.
 - (M) _Demolish Strutures_: If a building has been selected by the player, a UI will display the name and a trash bin to destroy the structure. When the trash bin icon has been clicked on, the structure will either disappear or explode from the game.
-- (M) _Temperature_: When the earth gets warmer, the temperature will rise. This is caused by more factories and cities being built. If the player wants to reduce the heat, they will need to have more trees alive and build energy strutures. Even if there is no factories, the earth will still heat up slowly when there is only a few energy structures.
+- (M) _Grids_: This should allow cursor when a building has been selected to be snapping around the world as it moves. It will provide a fixed position that helps avoid colliding objects to each other.
+- (M) _Temperature_: When the earth gets warmer, the temperature will rise. This is caused by more factories and cities being built. If the player wants to reduce the heat, they will need to have more trees alive and build energy structures. Even if there are no factories, the earth will still heat up slowly when there are only a few energy structures.
 - (M) _Energy_: It will be consumed for powering the city and improve maintaining the health of the earth.
-- (M) _Money_: It will be used for spending products to increase the scale of the city.
+- (M) _Money_: It will be used for spending products of buildings to increase the scale of the city and population.
 - (S) _Random Fire_ - Too much energy would cause the trees to be on fire.
 - (C) _Research_: For a player to increase money and better energy resources, an education building is required. This will allow the player to research from their incomes to improve the tech skills with better structure versions.
 - (C) _Extreme Events_: Heavy Wind, Rain or Sandstorms will be caused if the temperature is too high. This will be caused by Climate Change.
