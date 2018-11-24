@@ -1,12 +1,15 @@
 Functional and non-functional requirements using the MoSCoW technique.
 
 ## Game Mechanics
-- (M) _Temperature_: When the earth gets warmer, the temperature will rise. This is caused by more factories and cities being built. To reduce the heat, the player will need to have more trees and energy.
-- (M) _Energy_: It will be used for powering the city.
+- (M) _Building Structures_: When the player opens his/her buy screen, he or she will be able to select one of the structures which would automatically attach to the mouse cursor. The player can only drop the structure if the location is suitable for it. If the LMB has been pressed, the structure would drop/spawn on the location that the cursor was facing.
+- (M) _Demolish Strutures_: If a building has been selected by the player, a UI will display the name and a trash bin to destroy the structure. When the trash bin icon has been clicked on, the structure will either disappear or explode from the game.
+- (M) _Temperature_: When the earth gets warmer, the temperature will rise. This is caused by more factories and cities being built. If the player wants to reduce the heat, they will need to have more trees alive and build energy strutures. Even if there is no factories, the earth will still heat up slowly when there is only a few energy structures.
+- (M) _Energy_: It will be consumed for powering the city and improve maintaining the health of the earth.
 - (M) _Money_: It will be used for spending products to increase the scale of the city.
 - (S) _Random Fire_ - Too much energy would cause the trees to be on fire.
+- (C) _Research_: For a player to increase money and better energy resources, an education building is required. This will allow the player to research from their incomes to improve the tech skills with better structure versions.
 - (C) _Extreme Events_: Heavy Wind, Rain or Sandstorms will be caused if the temperature is too high. This will be caused by Climate Change.
-- (C) _Sea Level Rises_ - If the ocean of the sea rises higher, it will cause a flood on the city.
+- (C) _Sea Level Rises_: If the ocean of the sea rises higher, it will cause a flood on the city.
 
 ## User Interface
 - (M) _Temperature Bar_: A thermometer that displays on screen during gameplay.
@@ -17,18 +20,19 @@ Functional and non-functional requirements using the MoSCoW technique.
 - (S) _Logo design_: The world splits in half. One side on fire or dying while the other side is green and healthy.
 
 ## 3D Models
-- (M) _Solar Panels_: It will gain energy from the sun for the player to use.
+- (M) _Wind Turbines_: It will produce a small amount of energy.
 - (M) _Trees_: Helps reduce the temperature from heating up. Blocks space to expand the city.
 - (M) _Small Stores_: Gives small money income, but consumes energy as well.
 - (M) _Big Supermarket_: Provides a large amount of money income, however, greatly consumes energy and increase heat temperature.
-- (M) _Factories_: 
+- (M) _Factories_: Coal Generator.
 - (M) _Houses_: Produces small money income as well as increasing people. Requires energy and cost land-space.
-- (S) _Wind Turbines_
+- (S) _Solar Panels_: It will gain 25% more energy from the sun for the player to use.
+- (S) _Power Plant_: It will produce 50% more energy but increases the heat of the earth.
 - (S) _Apartments_: Offers a large amount of money income and population but dramatically uses a lot of energy and increase temperature.
-- (S) _Civilians_
+- (S) _Civilians_: To show life in the city.
 - (C) _Office Buildings_
-- (C) _School/College/University_: Allows the player to level up to the next stage to use new buildings/products in their city
-- (C) _Cars_
+- (C) _School/College/University_: Allows the player to level up to the next stage to use new buildings/products in their city.
+- (C) _Cars_: To show life in the city.
 
 ## Sound Effects
 - (M) _Factories_: Loud noise sounding mechanical and lots of smoke to indicate the factory running at full capacity.
