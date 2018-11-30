@@ -23,11 +23,13 @@ Strengths, Weaknesses, Opportunities and Threats.
 - Looking into and understanding a few specific audiences.
 - Relevant to other games such as The Sims that has a similar Tycoon type.
 - Investors will take interest in the game and possibly set up events or exhibitions of the game.
+- The game is ethical and will have a positive impact.
 
 ## Threats
 - Different types of gamers having different interest.
 - The possibility of people not liking the idea.
 - A general audience who are into video games are Shooters, which can smaller the size to find more players into our game.
 - The possibility of people being offended or sensitive to the content.
-- Game's of similar genre will exist so may result in losing fan-base
+- Game's of similar genre already exist so may result in losing fan-base
+- Similar games may release at the same time.
 
