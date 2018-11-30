@@ -2,11 +2,14 @@ The name of this project is called, Save Our World and it will be a 3D Interacti
 
 ## Gameplay
 When the player starts the game, they are greeted to an empty land, filled with tree and wildlife. From there, the player begins to build a city for humans to live in. The player has the choice to create any structures such as houses for population, factories for resources and solar panels for energy. 
+
 Throughout the player’s gameplay, there will be a thermometer on the right-hand side of the screen providing a constant visual representation of how the player is progressing. If the temperature becomes too high, then the game is over which the earth ends up exploding. This event is caused when the player does not take care of the environment by only having fewer trees and energy to produce for the earth. 
+
 As for level progression, there will be only one playable map to play on, however, it will provide good and fun replay value. This is because the player will develop new skills within understanding the fundamentals of the game and experimenting with new tactics that would lead to different expectations.
 
 ## Visual Style
 The art style of the game will be a 3D low poly with models being created using Blender and then imported into the scene in Unity. The 3D models will require less time to produce fewer detail models, which will help add more visual content into the game. Although they will have lower details, they will be aimed to present distinctive features for the player to notice it easily on what it is by viewing the model, rather than reading the name of it.
+
 In addition to the art style, the lighting existing in the game world would try to concentrate on creating a feeling sense of happiness and friendly to the game to make it more appealing for the audience. However, if the player is doing a bad thing in the game, the beauty of the lighting would be changed dramatically in a fear and darker tone. This is an effective way to create an illusion for the player, but also informing the player’s status.
 
 ## Research
