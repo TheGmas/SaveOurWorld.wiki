@@ -17,9 +17,9 @@ Gantt Chart
 ## Storyboards
 These storyboards show a core gameplay overview when the player wins the game, and when the player loses the game. Although, as the game focuses on a survival RTS style, it's unlikely there will be a win state implemented, that will have to be seen on the production phase.
 
-- Victory Core: https://drive.google.com/file/d/0B83Qd7KS2XF8c29UTVBvdkxWTW1kUkppdWZ6cnE1M2ZGbVdZ/view?usp=sharing
+- Victory Core: ![global warming - victory overall by zarin](https://user-images.githubusercontent.com/24879910/49306763-1143e200-f4cb-11e8-89d1-099b18b41405.JPG)
 (By **Zarin**)
-- Game Over Core: https://drive.google.com/file/d/0B83Qd7KS2XF8N04wVDc2YWFmb0pFTVlPT2Uxd0p3Z3Bnc0U4/view?usp=sharing
+- Game Over Core: ![global warming - game over overall by kyle](https://user-images.githubusercontent.com/24879910/49306769-1739c300-f4cb-11e8-8df2-4074fc391c89.JPG)
 (By **Kyle**)
 
 ## Artefact Designs
