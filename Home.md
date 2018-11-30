@@ -19,6 +19,7 @@ These storyboards show a core gameplay overview when the player wins the game, a
 
 - Victory Core: ![global warming - victory overall by zarin](https://user-images.githubusercontent.com/24879910/49306763-1143e200-f4cb-11e8-89d1-099b18b41405.JPG)
 (By **Zarin**)
+
 - Game Over Core: ![global warming - game over overall by kyle](https://user-images.githubusercontent.com/24879910/49306769-1739c300-f4cb-11e8-8df2-4074fc391c89.JPG)
 (By **Kyle**)
 
