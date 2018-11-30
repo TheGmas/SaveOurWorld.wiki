@@ -11,5 +11,7 @@ In addition to the art style, the lighting existing in the game world would try 
 
 ## Research
 Global Warming is a dangerous topic as if the earth gets too hot, the core could cause an eruption that can lead to destroying the earth. Climate Change includes in this topic as its part of the side effects that cause Global Warming to happen. 
+
 Based on NASA’s evidence (NASA, 2009), the Climate Change effects on global heat temperature, warming oceans, sea level rises, extreme events such as storms. As well as the increasing heat on the earth, pollution that comes from factories and cars is another major cause to Climate Change as they create acid rain from the air, down to the forest environment where the green begins to dry out and die. Without the green environment, there is less air to produce which would lead to humans and animals suffering. It is part of life that humans should care of and not destroy it.
+
 In other words, Save Our World will be influenced and educate many people who will play the game. According to ScienceDaily (ScienceDaily, 2017), they quoted “video games can shape our brains and behaviour”. This means if the player were to use various methods to save the environment and prevent global warming in-game, their methods would be more likely apply their daily lives out of habit meaning that there is a better chance of it being subconsciously implemented into their minds. 
