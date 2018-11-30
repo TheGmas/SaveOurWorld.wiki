@@ -21,3 +21,6 @@ In other words, Save Our World will be influenced and educate many people who wi
 
 _Global Temperature 1967_ (NASA, 2018)
 ![global warming temperature 1967](https://user-images.githubusercontent.com/24879910/49306384-ef962b00-f4c9-11e8-98d1-095dd04d509b.jpg)
+
+_Global Temperature 2017_ (NASA, 2018)
+![global warming temperature 2017](https://user-images.githubusercontent.com/24879910/49306519-4ac81d80-f4ca-11e8-834a-065943aa7019.jpg)
