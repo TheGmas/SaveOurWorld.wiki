@@ -22,8 +22,9 @@ These storyboards show a core gameplay overview when the player wins the game, a
 - Game Over Core: https://drive.google.com/file/d/0B83Qd7KS2XF8N04wVDc2YWFmb0pFTVlPT2Uxd0p3Z3Bnc0U4/view?usp=sharing
 (By **Kyle**)
 
-## Artefact Designs Link
-https://drive.google.com/drive/folders/1oMQIVMykaLgeWFUarHCAWA_FwbDoa0pD?usp=sharing
+## Artefact Designs
+This section will include all of the high fidelity resources that have been created in a digital platform. These include UI, 3D Models, Game Mechanics and Illustrations.
+- https://drive.google.com/drive/folders/1oMQIVMykaLgeWFUarHCAWA_FwbDoa0pD?usp=sharing
 
 ## Prototype on Marvel
-https://marvelapp.com/a58ib14
+- https://marvelapp.com/a58ib14
