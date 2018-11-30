@@ -29,4 +29,5 @@ Strengths, Weaknesses, Opportunities and Threats.
 - The possibility of people not liking the idea.
 - A general audience who are into video games are Shooters, which can smaller the size to find more players into our game.
 - The possibility of people being offended or sensitive to the content.
+- Game's of similar genre will exist so may result in losing fan-base
 
