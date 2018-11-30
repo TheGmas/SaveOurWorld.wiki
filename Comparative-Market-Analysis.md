@@ -2,7 +2,7 @@
 Strengths, Weaknesses, Opportunities and Threats.
 
 ## Strengths
-- Commutated and organised on the project.
+- Well communicated and organised on the project.
 - One team member is excellent on UI design.
 - One team member works in Low Poly 3D Modelling which it is fast and quick for creating assets.
 - One team member is highly skilled in C# programming
