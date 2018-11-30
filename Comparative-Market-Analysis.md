@@ -12,7 +12,7 @@ Strengths, Weaknesses, Opportunities and Threats.
 - Team members understand the logic behind video games.
 
 ## Weaknesses
-- Time-consuming on development.
+- Time-consuming to develop a game.
 - Difficult management on other projects from the courses to work on.
 - The possibility of one team member not being available.
 - No Multiplayer included which could cause players to feel anti-social.
@@ -24,12 +24,13 @@ Strengths, Weaknesses, Opportunities and Threats.
 - Relevant to other games such as The Sims that has a similar Tycoon type.
 - Investors will take interest in the game and possibly set up events or exhibitions of the game.
 - The game is ethical and will have a positive impact.
+- Focuses on a current and relevant issue.
 
 ## Threats
 - Different types of gamers having different interest.
 - The possibility of people not liking the idea.
 - A general audience who are into video games are Shooters, which can smaller the size to find more players into our game.
 - The possibility of people being offended or sensitive to the content.
-- Game's of similar genre already exist so may result in losing fan-base
+- Game's of similar genre already exist so may result in losing fan-base.
 - Similar games may release at the same time.
 
