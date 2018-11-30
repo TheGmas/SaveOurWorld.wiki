@@ -11,10 +11,8 @@ Write a brief description of your changes/imports you make for everyone to under
 ## Gantt Chart
 The chart will help us keep on track with our schedule and tasks to do. Even if this chart is on Trello, I do think it's still wise enough to have it on both sites.
 
-- https://docs.google.com/spreadsheets/d/1LTOn2mXvd3MrJ8CucIc3WYEwO__LPRkjl1sPBQiu41I/edit?usp=sharing
-
--New Gantt Chart 
-https://docs.google.com/spreadsheets/d/19n0AXFSP7TBt4pul6z6-N-gnVCVE0khp-_rdsk9KFMY/edit?usp=sharing
+Gantt Chart 
+- https://docs.google.com/spreadsheets/d/19n0AXFSP7TBt4pul6z6-N-gnVCVE0khp-_rdsk9KFMY/edit?usp=sharing
 
 ## Storyboards
 These storyboards show a core gameplay overview when the player wins the game, and when the player loses the game. Although, as the game focuses on a survival RTS style, it's unlikely there will be a win state implemented, that will have to be seen on the production phase.
