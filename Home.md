@@ -29,3 +29,6 @@ This section will include all of the high fidelity resources that have been crea
 
 ## Prototype on Marvel
 - https://marvelapp.com/a58ib14
+
+## Heuristic Evaluation Worksheet
+- https://docs.google.com/document/d/1w6dUZ9WtLLGA5AcX6LSGnFWq6FKois79wxlrpqq_cdg/edit?usp=sharing
