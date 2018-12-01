@@ -24,3 +24,17 @@ _Global Temperature 1967_ (NASA, 2018)
 
 _Global Temperature 2017_ (NASA, 2018)
 ![global warming temperature 2017](https://user-images.githubusercontent.com/24879910/49306519-4ac81d80-f4ca-11e8-834a-065943aa7019.jpg)
+
+## References
+- Caitlyn, K., 2015. What's the difference between global warming and climate change?. [Online] 
+Available at: https://www.climate.gov/news-features/climate-qa/whats-difference-between-global-warming-and-climate-change
+[Accessed 09 November 2018].
+- NASA, 2009. NASA: Climate Change and Global Warming. [Online] 
+Available at: https://climate.nasa.gov/evidence/
+[Accessed 26 October 2018].
+- NASA, 2018. Global Temperature. [Online] 
+Available at: https://climate.nasa.gov/vital-signs/global-temperature/
+[Accessed 23 November 2018].
+- ScienceDaily, 2017. Video games can change your brain. [Online] 
+Available at: https://www.sciencedaily.com/releases/2017/06/170622103824.htm
+[Accessed 23 November 2018].
