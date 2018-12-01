@@ -9,7 +9,7 @@ Write a brief description of your changes/imports you make for everyone to under
 - (Artist) **Zarin**: Sound Design.
 
 ## Gantt Chart
-The chart will help us keep on track with our schedule and tasks to do. Even if this chart is on Trello, I do think it's still wise enough to have it on both sites.
+The chart will help us keep on track with our schedule and tasks to do. It explains the steps involved during the production stage (term 2). 
 
 Gantt Chart 
 - https://docs.google.com/spreadsheets/d/19n0AXFSP7TBt4pul6z6-N-gnVCVE0khp-_rdsk9KFMY/edit?usp=sharing
