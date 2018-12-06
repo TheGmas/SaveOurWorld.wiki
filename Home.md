@@ -3,7 +3,13 @@ This wiki will include all of the elements of our development resources includin
 There is a separate section that discusses the concept and vision of the game, the requirements for each individual role as well as a S.W.O.T analysis of the Save Our World product.
 
 ## Trello
-The Trello account can be found at https://trello.com/digitalmediaproject
+The Trello page can be found at https://trello.com/digitalmediaproject
+
+If you want to have a quicker access to the boards, the links will be provided below.
+- Asset Features: https://trello.com/invite/b/B3CIQ9Xc/72a28ca0640d11e1064cafcc59a49c73/asset-features
+- Objectives To Complete: https://trello.com/invite/b/Rv14yUxv/47da617e14824b3dec9e3bcb79224b51/objectives-to-complete
+- Project Planning: https://trello.com/invite/b/NI5LWXVy/f499d12eaf5e344ad1ffd1341b83bdce/project-planning
+- Team Roles: https://trello.com/invite/b/wVidkUpv/0d4fd7c91564f5e8a6daec15a7dc729b/team-roles
 
 ## Group Roles
 - (Engineer) **Sam**: Programming & Game Design on Unity.
