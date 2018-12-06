@@ -1,6 +1,6 @@
 # Welcome to the Save Our World wiki. 
-This wiki will include all of the elements of our development resources. Please be careful when using GitHub, look at tutorials on YouTube before you make a decision to change something on the project. 
-Write a brief description of your changes/imports you make for everyone to understand and for the admin, **Sam** to accept your changes into the project.
+This wiki will include all of the elements of our development resources including, the group roles, a link to the Gantt chart and prototyping designs. 
+There is a separate section that discusses the concept and vision of the game, the requirements for each individual role as well as a S.W.O.T analysis of the Save Our World product.
 
 ## Group Roles
 - (Engineer) **Sam**: Programming & Game Design on Unity.
