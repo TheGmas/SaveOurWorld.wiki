@@ -2,6 +2,9 @@
 This wiki will include all of the elements of our development resources including, the group roles, a link to the Gantt chart and prototyping designs. 
 There is a separate section that discusses the concept and vision of the game, the requirements for each individual role as well as a S.W.O.T analysis of the Save Our World product.
 
+## Trello
+The Trello account can be found at https://trello.com/digitalmediaproject
+
 ## Group Roles
 - (Engineer) **Sam**: Programming & Game Design on Unity.
 - (Designer) **Natalie**: UI & UX Design.
