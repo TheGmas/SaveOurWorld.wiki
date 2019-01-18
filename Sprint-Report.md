@@ -6,7 +6,7 @@ Scrum Master: **Natalie Justice**
 ## Tasks set for the Sprint (Sprint Backlog): 
 •	Create three variations of small to medium houses, using Blender.
 
-•	Create two variations factories, using Blender.
+•	Create two variations of factories, using Blender.
 
 •	Create a logo design: The world is split in half. One side on fire or dying, while the other side is green and healthy. 
 
