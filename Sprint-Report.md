@@ -1,6 +1,7 @@
 # Sprint: 01
-## Date: 18/01/2019 - 25/01/2019
-## Scrum Master: Natalie Justice
+Date: _18/01/2019 - 25/01/2019_
+
+Scrum Master: **Natalie Justice**
 
 ## Tasks set for the Sprint (Sprint Backlog): 
 •	Model Houses: Produces small money income as well as increasing people. Requires energy and cost land-space.
