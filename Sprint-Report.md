@@ -27,9 +27,9 @@ Scrum Master: **Natalie Justice**
 
 - The logo has been implemented into a main screen, with rectangles representing buttons for new game, load game, settings/help and credits. 
 
-- Sound effects for the factories and an alert sound have been recorded or produced and edited using Audacity.
-
 - The code has been implemented for the function of building factories. When the LMB is clicked a building spawns in the scene. 
+
+- Sound effects for the factories and an alert sound have been recorded or produced and edited using Audacity.
 
 # Sprint: 02
 Date: 25/01/2019 - 01/02/2019
