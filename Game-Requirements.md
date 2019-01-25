@@ -39,11 +39,15 @@ Functional and non-functional requirements using the MoSCoW technique.
 ## Sound Effects
 - **(M) _Factories_: Loud noise sounding mechanical and lots of smoke to indicate the factory running at full capacity.**
 - **(M) _Alert_: For rising temperature or other consequences. Alarm sound used to indicate something in the world being unbalanced.**
+- (M) _Menu Click Sound_: To let the player know the button has been pressed.
+- (M) _Menu Hover Sound_: To let the player know that the mouse is hovering over the button.
 - (S) _Explosion_: Most likely to be used for the world being destroyed.
-- (S) _Money/Resources_: A little ding noise to indicate the player gaining money/resources everytime they reduce CO2.
+- (S) _Money_: A little cash register sound to indicate money being collected.
 - (S) _Singing Birds_: For the environment outside the city.
 - (S) _Busy City_: Ambient nose to make the city feel more real.
+- (C) _Constructions_: When the buildings spawn, it will make construction noises to let the player know it's being built.
 - (C) _Wind_: Ambient noise to make the world feel more alive.
+- (C) _Screaming People in Fear_: If the temperature is too high, the people will fear in panic.
 
 ## Music
 - (S) _Introduction_: The music at the Menu screen as the opening theme of the game.
