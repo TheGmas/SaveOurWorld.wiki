@@ -19,6 +19,18 @@ Scrum Master: **Natalie Justice**
 •	An alert sound: For rising temperature or other consequences. Alarm sound used to indicate something in the world being unbalanced.  
 
 ## Sprint Review - Report on what has been done and how
+-      Three variations of houses have been created in blender.
+
+-      Two variations of factories have been made.
+
+-      A logo has been designed using Illustrator.
+
+-      The logo has been implemented into a main screen, with rectangles representing buttons for new game, load game, settings/help and credits. 
+
+-      Sound effects for the factories and an alert sound have been recorded or produced and edited using Audacity.
+
+-      The code has been implemented for the function of building factories. When the LMB is clicked a building spawns in the scene. 
+
 
 # Sprint: 02
 
