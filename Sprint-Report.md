@@ -37,7 +37,31 @@ Date: 25/01/2019 - 01/02/2019
 Scrum Master: **Kyle Carpio**
 
 ## Tasks set for the Sprint (Sprint Backlog):
+- Create one Wind Turbine model using Blender.
 
+- Create one small Store model using Blender.
+
+- Create two Tree models using Blender.
+
+- Create the Settings/Option UI using Adobe programs. Etc, Photoshop & Illustrator.
+
+- Create the Temperature Bar UI using Adobe programs. Etc, Photoshop & Illustrator.
+
+- Implement the Temperature Mechanic using Unity with C# programming.
+
+- Implement the Money Mechanic using Unity with C# programming.
+
+- Implement the Energy Mechanic using Unity with C# programming.
+
+- Implement the Demolish Mechanic using Unity with C# programming. (If there is some spare time to do it.)
+
+- Design or Record a Menu Click Sound using sound programs such as Audacity. 
+
+- Design or Record a Menu Hover Sound using sound programs such as Audacity. 
+
+- Design or Record a Explosion using sound programs such as Audacity. 
+
+- Design or Record a Money using sound programs such as Audacity. 
 
 # Sprint: 03
 
