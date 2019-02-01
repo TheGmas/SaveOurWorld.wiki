@@ -78,7 +78,7 @@ Scrum Master: **Kyle Carpio**
 
 - The Money Mechanic was created using Unity.
 
-- The Energy Mechanic using Unity with C# programming.
+- The Energy Mechanic was created using Unity.
 
 # Sprint: 03
 
