@@ -15,16 +15,16 @@ Functional and non-functional requirements using the MoSCoW technique.
 
 ## User Interface
 - (M) _Inventory Screen_: Shows the player their progress and how much resources income they have. This can be money, energy, people and so on.
-- (M) _Options to Buy screen_: The player can purchase additional buildings or wind turbines/solar panels to improve the environment.
+- **(M) _Options to Buy screen_: The player can purchase additional buildings or wind turbines/solar panels to improve the environment.**
 - **(M) _Main Menu screen_: Displays new game, load game, options/settings and credit.** (50% Completed. 50% needs to be implemented and applied in Unity.)
-- (S) _Temperature Bar_: A thermometer that displays on screen during gameplay.
+- **(S) _Temperature Bar_: A thermometer that displays on screen during gameplay.**
 - (S) _End Game screen_: If the temperature becomes too high, then it will be game over for the player as the world explodes.
 - **(S) _Logo design_: The world splits in half. One side on fire or dying while the other side is green and healthy.**
 
 ## 3D Models
-- (M) _Wind Turbines_: It will produce a small amount of energy.
-- (M) _Trees_: Helps reduce the temperature from heating up. Blocks space to expand the city.
-- (M) _Small Stores_: Gives small money income, but consumes energy as well.
+- **(M) _Wind Turbines_: It will produce a small amount of energy.**
+- **(M) _Trees_: Helps reduce the temperature from heating up. Blocks space to expand the city.**
+- **(M) _Small Stores_: Gives small money income, but consumes energy as well.**
 - (M) _Big Supermarket_: It provides a large amount of money income, however, greatly consumes energy and increase heat temperature.
 - **(M) _Factories_: Coal Generator.**
 - **(M) _Houses_: Produces small money income as well as increasing people. Requires energy and cost land-space.**
