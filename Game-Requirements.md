@@ -18,6 +18,7 @@ Functional and non-functional requirements using the MoSCoW technique.
 - **(M) _Options to Buy screen_: The player can purchase additional buildings or wind turbines/solar panels to improve the environment.**
 - **(M) _Main Menu screen_: Displays new game, load game, options/settings and credit.** (50% Completed. 50% needs to be implemented and applied in Unity.)
 - **(M) _Settings screen_: Displays the keys the player can use and option to adjust the volume.**
+- (S) _Start screen_: The player should be presented with a screen informing them on the gameplay.
 - **(S) _Temperature Bar_: A thermometer that displays on screen during gameplay.**
 - (S) _End Game screen_: If the temperature becomes too high, then it will be game over for the player as the world explodes.
 - **(S) _Logo design_: The world splits in half. One side on fire or dying while the other side is green and healthy.**
