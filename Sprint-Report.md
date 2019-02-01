@@ -81,6 +81,8 @@ Scrum Master: **Kyle Carpio**
 - The Energy Mechanic was created using Unity.
 
 # Sprint: 03
-Date: 0
+Date: 08/02/2019 - 15/02/2019
+
+Scrum Master: 
 
 # Sprint: 04
