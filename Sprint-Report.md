@@ -61,7 +61,14 @@ Scrum Master: **Kyle Carpio**
 
 - Design or Record a Explosion using sound programs such as Audacity. 
 
-- Design or Record a Money using sound programs such as Audacity. 
+- Design or Record a Money using sound programs such as Audacity.
+
+## Sprint Review - Report on what has been done and how
+- One completed model of the Wind Turbine. Static only.
+
+- One completed model of the Small Store. Static only.
+
+- Two variations of the Trees have been made.
 
 # Sprint: 03
 
