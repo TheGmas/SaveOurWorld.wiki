@@ -64,11 +64,21 @@ Scrum Master: **Kyle Carpio**
 - Design or Record a Money using sound programs such as Audacity.
 
 ## Sprint Review - Report on what has been done and how
-- One completed model of the Wind Turbine. Static only.
+- One completed model of the Wind Turbine with Blender.
 
-- One completed model of the Small Store. Static only.
+- One completed model of the Small Store with Blender.
 
-- Two variations of the Trees have been made.
+- Two variations of the Trees have been made in Blender.
+
+- Settings/Option UI have been created in Adobe Photoshop and Illustrator.
+
+- Temperature Bar UI have been created in Adobe Photoshop and Illustrator.
+
+- The Temperature Mechanic was created using Unity.
+
+- The Money Mechanic was created using Unity.
+
+- The Energy Mechanic using Unity with C# programming.
 
 # Sprint: 03
 
