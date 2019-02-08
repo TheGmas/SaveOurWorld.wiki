@@ -86,6 +86,19 @@ Date: 08/02/2019 - 15/02/2019
 Scrum Master: Sam
 
 ## Tasks set for the Sprint (Sprint Backlog):
+-Implementation of the Roads mechanic.
+
+-Full implementation of the temperature mechanic.
+
+-Importing the UI from concept into Unity.
+
+-Creating instructions screen for player when new game is clicked.
+
+-Creating hills to surround the playing space.
+
+-Finishing Supermarket model.
+
+-Applying lighting settings.
 
 ## Sprint Review - Report on what has been done and how
 
