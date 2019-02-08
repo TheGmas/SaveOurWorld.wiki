@@ -30,7 +30,7 @@ Functional and non-functional requirements using the MoSCoW technique.
 - (M) _Big Supermarket_: It provides a large amount of money income, however, greatly consumes energy and increase heat temperature.
 - **(M) _Factories_: Coal Generator.**
 - **(M) _Houses_: Produces small money income as well as increasing people. Requires energy and cost land-space.**
-- (S) Hills/Cliffs: Environment.
+- (S) _Hills/Cliffs_: Environment.
 - (S) _Solar Panels_: It will gain 25% more energy from the sun for the player to use.
 - (S) _Power Plant_: It will produce 50% more energy but increases the heat of the earth.
 - (S) _Apartments_: Offers a large amount of money income and population but dramatically uses a lot of energy and increase temperature.
