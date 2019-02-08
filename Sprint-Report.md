@@ -10,7 +10,7 @@ Scrum Master: **Natalie Justice**
 
 - Create a logo design: The world is split in half. One side on fire or dying, while the other side is green and healthy. 
 
-- Produce a Main Menu screen: Displays logo, new game, load game, options/settings and credits. 
+- Produce the Main Menu screen: Displays logo, new game, load game, options/settings and credits. 
 
 - Building Structures: When the player selects a structure, it will attach to the mouse cursor. The player can drop the structure in the scene. If the LMB has been pressed, the structure would drop/spawn on the location that the cursor is facing. 
 
@@ -25,7 +25,7 @@ Scrum Master: **Natalie Justice**
 
 - A logo has been designed using Illustrator.
 
-- The logo has been implemented into a main screen, with rectangles representing buttons for new game, load game, settings/help and credits. 
+- The logo has been implemented into the main screen, with rectangles representing buttons for the new game, load game, settings/help and credits. 
 
 - The code has been implemented for the function of building factories. When the LMB is clicked a building spawns in the scene. 
 
@@ -59,7 +59,7 @@ Scrum Master: **Kyle Carpio**
 
 - Design or Record a Menu Hover Sound using sound programs such as Audacity. 
 
-- Design or Record a Explosion using sound programs such as Audacity. 
+- Design or Record an Explosion using sound programs such as Audacity. 
 
 - Design or Record a Money using sound programs such as Audacity.
 
@@ -72,7 +72,7 @@ Scrum Master: **Kyle Carpio**
 
 - Settings/Option UI have been created in Adobe Photoshop and Illustrator.
 
-- Temperature Bar UI have been created in Adobe Photoshop and Illustrator.
+- Temperature Bar UI has been created in Adobe Photoshop and Illustrator.
 
 - The Temperature Mechanic was created using Unity.
 
@@ -80,25 +80,37 @@ Scrum Master: **Kyle Carpio**
 
 - The Energy Mechanic was created using Unity.
 
+- The Explosion sound was created.
+
+- The Money sound was created.
+
+- The Factory sound was created.
+
+- The Game Over music was created.
+
+- Two in-game themes were created.
+
+- Mouse Click and Mouse Hover sounds were not created.
+
 # Sprint: 03
 Date: 08/02/2019 - 15/02/2019
 
 Scrum Master: **Sam**
 
 ## Tasks set for the Sprint (Sprint Backlog):
-* Implementation of the Roads mechanic.
+- Implementation of the Roads mechanic.
 
-* Full implementation of the temperature mechanic.
+- Full implementation of the temperature mechanic.
 
-* Importing the UI from concept into Unity.
+- Importing the UI from concept into Unity.
 
-* Creating instructions screen for player when new game is clicked.
+- Creating instructions screen for the player when a new game is clicked.
 
-* Creating hills to surround the playing space.
+- Creating hills to surround the playing space.
 
-* Finishing Supermarket model.
+- Finishing the Supermarket model.
 
-* Applying lighting settings.
+- Applying lighting settings.
 
 ## Sprint Review - Report on what has been done and how
 
