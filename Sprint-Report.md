@@ -1,5 +1,5 @@
 # Sprint: 01
-Date: _18/01/2019 - 25/01/2019_
+Date: _18/01/2019 - 01/02/2019_
 
 Scrum Master: **Natalie Justice**
 
@@ -32,7 +32,7 @@ Scrum Master: **Natalie Justice**
 - Sound effects for the factories and an alert sound have been recorded or produced and edited using Audacity.
 
 # Sprint: 02
-Date: 25/01/2019 - 08/02/2019
+Date: 01/01/2019 - 08/02/2019
 
 Scrum Master: **Kyle Carpio**
 
