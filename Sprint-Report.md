@@ -83,6 +83,10 @@ Scrum Master: **Kyle Carpio**
 # Sprint: 03
 Date: 08/02/2019 - 15/02/2019
 
-Scrum Master: 
+Scrum Master: Sam
+
+## Tasks set for the Sprint (Sprint Backlog):
+
+## Sprint Review - Report on what has been done and how
 
 # Sprint: 04
