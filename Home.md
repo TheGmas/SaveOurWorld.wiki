@@ -46,4 +46,4 @@ This section will include all of the high fidelity resources that have been crea
 - Save Our World - Menu Theme Attempt 01: https://drive.google.com/file/d/1MvvoHQ6QBd_yvSTBnPmISaF63W--0QwV/view?usp=sharing
 
 ## Beta Version
-- https://drive.google.com/file/d/1o4XFWIAfgXL2LYAbfrSYg-QlXe3Z66NR/view?usp=sharing
+- Video Teaser: https://drive.google.com/file/d/1o4XFWIAfgXL2LYAbfrSYg-QlXe3Z66NR/view?usp=sharing
