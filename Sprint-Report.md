@@ -10,7 +10,7 @@ Scrum Master: **Natalie Justice**
 
 - Create a logo design: The world is split in half. One side on fire or dying, while the other side is green and healthy. 
 
-- Produce the Main Menu screen: Displays logo, new game, load game, options/settings and credits. 
+- Produce the Main Menu screen: Displays logo, new game, load game, options/settings, and credits. 
 
 - Building Structures: When the player selects a structure, it will attach to the mouse cursor. The player can drop the structure in the scene. If the LMB has been pressed, the structure would drop/spawn on the location that the cursor is facing. 
 
@@ -25,7 +25,7 @@ Scrum Master: **Natalie Justice**
 
 - A logo has been designed using Illustrator.
 
-- The logo has been implemented into the main screen, with rectangles representing buttons for the new game, load game, settings/help and credits. 
+- The logo has been implemented into the main screen, with rectangles representing buttons for the new game, load game, settings/help, and credits. 
 
 - The code has been implemented for the function of building factories. When the LMB is clicked a building spawns in the scene. 
 
@@ -93,7 +93,7 @@ Scrum Master: **Kyle Carpio**
 - Mouse Click and Mouse Hover sounds were not created.
 
 # Sprint: 03
-Date: 08/02/2019 - 15/02/2019
+Date: 08/02/2019 - 22/02/2019
 
 Scrum Master: **Sam Gittens**
 
@@ -106,13 +106,15 @@ Scrum Master: **Sam Gittens**
 
 - Creating instructions screen for the player when a new game is clicked.
 
+- Adding information to the credit's bar.
+
 - Modelling hills to surround the playing space.
 
 - Modelling Solar panels for variation of gaining energy.
 
-- Modelling a Supermarket for a income expansion.
+- Modelling a Supermarket for an income expansion.
 
-- Applying lighting settings.
+- Apply and improve lighting settings.
 
 ## Sprint Review - Report on what has been done and how
 
