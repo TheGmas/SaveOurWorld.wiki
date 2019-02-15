@@ -95,7 +95,7 @@ Scrum Master: **Kyle Carpio**
 # Sprint: 03
 Date: 08/02/2019 - 15/02/2019
 
-Scrum Master: **Sam**
+Scrum Master: **Sam Gittens**
 
 ## Tasks set for the Sprint (Sprint Backlog):
 - Implementation of the Roads mechanic.
@@ -106,9 +106,11 @@ Scrum Master: **Sam**
 
 - Creating instructions screen for the player when a new game is clicked.
 
-- Creating hills to surround the playing space.
+- Modelling hills to surround the playing space.
 
-- Finishing the Supermarket model.
+- Modelling Solar panels for variation of gaining energy.
+
+- Modelling a Supermarket for a income expansion.
 
 - Applying lighting settings.
 
