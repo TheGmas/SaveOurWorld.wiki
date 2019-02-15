@@ -98,9 +98,9 @@ Date: 08/02/2019 - 22/02/2019
 Scrum Master: **Sam Gittens**
 
 ## Tasks set for the Sprint (Sprint Backlog):
-- Implementation of the Roads mechanic.
+- Implementation and working version of the Road mechanic.
 
-- Full implementation of the temperature mechanic.
+- Full implementation and working version of the Temperature mechanic.
 
 - Importing the UI from concept into Unity.
 
@@ -115,6 +115,10 @@ Scrum Master: **Sam Gittens**
 - Modelling a Supermarket for an income expansion.
 
 - Apply and improve lighting settings.
+
+- Organise and adjust the gameObjects by replacing new models to it.
+
+- Setup the end of the map areas around the level.
 
 ## Sprint Review - Report on what has been done and how
 
