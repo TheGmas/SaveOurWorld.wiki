@@ -39,12 +39,16 @@ Functional and non-functional requirements using the MoSCoW technique.
 - (C) _School/College/University_: Allows the player to level up to the next stage to use new buildings/products in their city.
 - (C) _Cars_: To show life in the city.
 
+## VFX
+- (C) _Smoke_: Applied on Factories producing smoke.
+- (C) _Explosion: Applied on the world blowing up.
+
 ## Sound Effects
 - **(M) _Factories_: Loud noise sounding mechanical and lots of smoke to indicate the factory running at full capacity.**
 - **(M) _Alert_: For rising temperature or other consequences. Alarm sound used to indicate something in the world being unbalanced.**
 - (M) _Menu Click Sound_: To let the player know the button has been pressed.
 - (M) _Menu Hover Sound_: To let the player know that the mouse is hovering over the button.
-- (S) _Explosion_: Most likely to be used for the world being destroyed.
+- **(S) _Explosion_: Most likely to be used for the world being destroyed.**
 - **(S) _Money_: A little cash register sound to indicate money being collected.**
 - (S) _Singing Birds_: For the environment outside the city.
 - (S) _Busy City_: Ambient nose to make the city feel more real.
