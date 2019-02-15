@@ -41,7 +41,7 @@ Functional and non-functional requirements using the MoSCoW technique.
 
 ## VFX
 - (C) _Smoke_: Applied on Factories producing smoke.
-- (C) _Explosion: Applied on the world blowing up.
+- (C) _Explosion_: Applied on the world blowing up.
 
 ## Sound Effects
 - **(M) _Factories_: Loud noise sounding mechanical and lots of smoke to indicate the factory running at full capacity.**
