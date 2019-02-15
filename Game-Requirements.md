@@ -27,7 +27,7 @@ Functional and non-functional requirements using the MoSCoW technique.
 - **(M) _Wind Turbines_: It will produce a small amount of energy.**
 - **(M) _Trees_: Helps reduce the temperature from heating up. Blocks space to expand the city.**
 - **(M) _Small Stores_: Gives small money income, but consumes energy as well.**
-- (M) _Big Supermarket_: It provides a large amount of money income, however, greatly consumes energy and increase heat temperature.
+- **(M) _Big Supermarket_: It provides a large amount of money income, however, greatly consumes energy and increase heat temperature.**
 - **(M) _Factories_: Coal Generator.**
 - **(M) _Houses_: Produces small money income as well as increasing people. Requires energy and cost land-space.**
 - (S) _Hills/Cliffs_: Environment.
@@ -45,7 +45,7 @@ Functional and non-functional requirements using the MoSCoW technique.
 - (M) _Menu Click Sound_: To let the player know the button has been pressed.
 - (M) _Menu Hover Sound_: To let the player know that the mouse is hovering over the button.
 - (S) _Explosion_: Most likely to be used for the world being destroyed.
-- (S) _Money_: A little cash register sound to indicate money being collected.
+- **(S) _Money_: A little cash register sound to indicate money being collected.**
 - (S) _Singing Birds_: For the environment outside the city.
 - (S) _Busy City_: Ambient nose to make the city feel more real.
 - (C) _Constructions_: When the buildings spawn, it will make construction noises to let the player know it's being built.
