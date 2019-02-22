@@ -121,5 +121,18 @@ Scrum Master: **Sam Gittens**
 - Setup the end of the map areas around the level.
 
 ## Sprint Review - Report on what has been done and how
+- The Temperature mechanic has been fully implemented in Unity, however, it requires the UI of the Thermometer.
+
+- The Menu & Settings UI designs implemented in Unity, but will require more reworking on the visuals to look appealing to the audience.
+
+- An instruction screen has been created in Illustrator, but it has not been implemented into Unity.
+
+- The credits has been included in Illustrator, although, it is not ready to be implemented into Unity.
+
+- Hills, Solar Panels and Supermarket has been created using Blender and implemented into Unity.
+
+- Lighting on the scene has been baked to visually look appealing. There will be more work into the lighting.
+
+- The Unity project is cleaner and the temporary models have been replaced with the newer models.
 
 # Sprint: 04
