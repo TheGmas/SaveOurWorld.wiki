@@ -133,7 +133,7 @@ Scrum Master: **Sam Gittens**
 
 - An instruction screen has been created in Illustrator, but it has not been implemented into Unity. (By Natalie)
 
-- The credits have been included in Illustrator, although, it is not ready to be implemented into Unity. (By Natalie)
+- The credits have been included in Illustrator and implemented in unity however it will be updated in the next sprint. (By Natalie)
 
 - Hills, Solar Panels and Supermarket has been created using Blender and implemented into Unity. (By Kyle)
 
