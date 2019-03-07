@@ -19,17 +19,17 @@ Scrum Master: **Natalie Justice**
 - An alert sound: For rising temperature or other consequences. Alarm sound used to indicate something in the world being unbalanced.  
 
 ## Sprint Review - Report on what has been done and how
-- Three variations of houses have been created in blender.
+- Three variations of houses have been created in Blender. (By Kyle)
 
-- Two variations of factories have been made.
+- Two variations of factories have been made in Blender. (By Kyle)
 
-- A logo has been designed using Illustrator.
+- A logo has been designed using Illustrator. (By Natalie)
 
-- The logo has been implemented into the main screen, with rectangles representing buttons for the new game, load game, settings/help, and credits. 
+- The logo has been implemented into the main screen, with rectangles representing buttons for the new game, load game, settings/help, and credits. (By Natalie)
 
-- The code has been implemented for the function of building factories. When the LMB is clicked a building spawns in the scene. 
+- The code has been implemented for the function of building factories. When the LMB is clicked a building spawns in the scene. (By Sam)
 
-- Sound effects for the factories and an alert sound have been recorded or produced and edited using Audacity.
+- Sound effects for the factories and an alert sound have been recorded or produced and edited using Audacity. (By Zarin)
 
 # Sprint: 02
 Date: 01/01/2019 - 08/02/2019
@@ -64,33 +64,31 @@ Scrum Master: **Kyle Carpio**
 - Design or Record a Money using sound programs such as Audacity.
 
 ## Sprint Review - Report on what has been done and how
-- One completed model of the Wind Turbine with Blender.
+- One completed model of the Wind Turbine with Blender. (By Kyle)
 
-- One completed model of the Small Store with Blender.
+- One completed model of the Small Store with Blender. (By Kyle)
 
-- Two variations of the Trees have been made in Blender.
+- Two variations of the Trees have been made in Blender. (By Kyle)
 
-- Settings/Option UI have been created in Adobe Photoshop and Illustrator.
+- Settings/Option UI have been created in Adobe Photoshop and Illustrator. (By Natalie)
 
-- Temperature Bar UI has been created in Adobe Photoshop and Illustrator.
+- Temperature Bar UI has been created in Adobe Photoshop and Illustrator. (By Natalie)
 
-- The Temperature Mechanic was created using Unity.
+- The Temperature Mechanic was created using Unity. (By Sam)
 
-- The Money Mechanic was created using Unity.
+- The Money Mechanic was created using Unity. (By Sam)
 
-- The Energy Mechanic was created using Unity.
+- The Energy Mechanic was created using Unity. (By Sam)
 
-- The Explosion sound was created.
+- The Explosion sound was created. (By Zarin)
 
-- The Money sound was created.
+- The Money sound was created. (By Zarin)
 
-- The Factory sound was created.
+- The Factory sound was created. (By Zarin)
 
-- The Game Over music was created.
+- The Game Over music was created. (By Zarin)
 
-- Two in-game themes were created.
-
-- Mouse Click and Mouse Hover sounds were not created.
+- Two in-game themes were created. (By Zarin)
 
 # Sprint: 03
 Date: 08/02/2019 - 22/02/2019
@@ -108,6 +106,8 @@ Scrum Master: **Sam Gittens**
 
 - Adding information to the credit's bar.
 
+- Work on the overall UI for improvements.
+
 - Modelling hills to surround the playing space.
 
 - Modelling Solar panels for variation of gaining energy.
@@ -120,20 +120,30 @@ Scrum Master: **Sam Gittens**
 
 - Setup the end of the map areas around the level.
 
+- Work on the prefabs set in Unity.
+
+- Export the sounds and music the best quality that is optimised as well in Unity.
+
+- Playtest the game to find any technical issues and provide possible solution fixes.
+
 ## Sprint Review - Report on what has been done and how
-- The Temperature mechanic has been fully implemented in Unity, however, it requires the UI of the Thermometer.
+- The Temperature mechanic has been fully implemented in Unity within the addition UI for it. However, the bar needs animations display in the game to show the changes. (By Sam & Kyle)
 
-- The Menu & Settings UI designs implemented in Unity, but will require more reworking on the visuals to look appealing to the audience.
+- The Menu & Settings UI designs implemented in Unity with the visuals improved to make it stand out and appealing to the game. (By Natalie)
 
-- An instruction screen has been created in Illustrator, but it has not been implemented into Unity.
+- An instruction screen has been created in Illustrator, but it has not been implemented into Unity. (By Natalie)
 
-- The credits has been included in Illustrator, although, it is not ready to be implemented into Unity.
+- The credits have been included in Illustrator, although, it is not ready to be implemented into Unity. (By Natalie)
 
-- Hills, Solar Panels and Supermarket has been created using Blender and implemented into Unity.
+- Hills, Solar Panels and Supermarket has been created using Blender and implemented into Unity. (By Kyle)
 
-- Lighting on the scene has been baked to visually look appealing. There will be more work into the lighting.
+- Lighting on the scene has been baked to visually look appealing. Changes to lighting may occur in further development. (By Kyle)
 
-- The Unity project is cleaner and the temporary models have been replaced with the newer models.
+- The Unity project is cleaner and the temporary models have been replaced with the newer models. (By Kyle)
+
+- The sounds and music have been implemented in Unity, working correctly with no issues. (By Zarin)
+
+- During the playtesting there were issues; the demolish feature is not working. The temperature increases but has no impact on the game world. When selecting a new building in the shop menu, it will still place the building you had before instead of picking the building you want. The temperature increases and decreases every time you move the camera sideways. Camera movement is a bit slow so it should be faster. (By Zarin)
 
 # Sprint: 04
 Date: 04/03/2019 - 08/03/2019
