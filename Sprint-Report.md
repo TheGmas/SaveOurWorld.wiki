@@ -47,6 +47,8 @@ Scrum Master: **Kyle Carpio**
 
 - Create the Temperature Bar UI using Adobe programs. Etc, Photoshop & Illustrator.
 
+- Create the Store screen using Adobe programs. Etc, Photoshop & Illustrator.
+
 - Implement the Temperature Mechanic using Unity with C# programming.
 
 - Implement the Money Mechanic using Unity with C# programming.
@@ -73,6 +75,8 @@ Scrum Master: **Kyle Carpio**
 - Settings/Option UI have been created in Adobe Photoshop and Illustrator. (By Natalie)
 
 - Temperature Bar UI has been created in Adobe Photoshop and Illustrator. (By Natalie)
+
+- The store UI screen has been created in Adobe Photoshop and Illustrator. (By Natalie)
 
 - The Temperature Mechanic was created using Unity. (By Sam)
 
@@ -101,6 +105,8 @@ Scrum Master: **Sam Gittens**
 - Full implementation and working version of the Temperature mechanic.
 
 - Importing the UI from concept into Unity.
+
+- Import and implement the store UI, to make buildings appear when buttons are clicked.
 
 - Creating instructions screen for the player when a new game is clicked.
 
@@ -134,6 +140,8 @@ Scrum Master: **Sam Gittens**
 - An instruction screen has been created in Illustrator, but it has not been implemented into Unity. (By Natalie)
 
 - The credits have been included in Illustrator and implemented in unity however it will be updated in the next sprint. (By Natalie)
+
+- It has been set up so that the buildings are now able to be built when the image of each building is clicked on. (By Natalie)
 
 - Hills, Solar Panels and Supermarket has been created using Blender and implemented into Unity. (By Kyle)
 
