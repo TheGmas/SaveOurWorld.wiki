@@ -178,5 +178,15 @@ Scrum Master: **Zarin Kamali**
 
 - Presentation needs to be started and should contain sections for each member to add their contributions.
 
+- Apartment building needs to be cut and scale down to free up some space on the scene.
+
+- Solar Panels need to be reworked on its position.
+
+- An Earth model needs to be texturised and implemented in Unity with an animation of it blowing up to pieces.
+
+- Apply trees in the main game scene with the option allowing them to be destroyed.
+
+- In-game UI needs reworking to look more easier to read and view.
+
 ## Sprint Review - Report on what has been done and how
 
