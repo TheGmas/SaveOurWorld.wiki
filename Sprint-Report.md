@@ -154,40 +154,29 @@ Scrum Master: **Sam Gittens**
 - During the playtesting there were issues; the demolish feature is not working. The temperature increases but has no impact on the game world. When selecting a new building in the shop menu, it will still place the building you had before instead of picking the building you want. The temperature increases and decreases every time you move the camera sideways. Camera movement is a bit slow so it should be faster. (By Zarin)
 
 # Sprint: 04
-Date: 04/03/2019 - 08/03/2019
+Date: 04/03/2019 - 15/03/2019
 
 Scrum Master: **Zarin Kamali**
 ## Tasks set for the Sprint (Sprint Backlog):
-- The main menu should have a quit button somewhere on screen so the user can exit the game
+- The main menu should have a quit button somewhere on the screen so the user can exit the game.
 
-- The in-game sound needs slight modification in terms of looping and matching with the main menu music
+- The in-game sound needs a slight modification in terms of looping and matching theme style with the main menu music.
 
-- The temperature bar still needs to be implemented correctly 
+- The Temperature bar still needs to be implemented correctly.
 
-- The price of each building should be changed where necessary
+- The price of each building and resources should be changed where necessary.
 
-- The "open shop" should be a little icon instead of text
+- The "Open Shop" should be an icon instead of text to easily help the users identify it.
 
-- The game itself should have a home icon so the user can go back to the game screen when they are in the shop or to the main menu
+- The game itself should have a home icon so the user can go back to the main menu.
 
-- The happiness meter should increase/decrease when it is necessary (i.e. when the temperature is too high)
+- The happiness meter should increase/decrease when it is necessary. (i.e. when the temperature is too high or when there are a few houses for them to live in)
 
-- The game could have a little music icon on somewhere on screen so the user can change between different in-game music
+- The game could have a little music icon somewhere on the screen so the user can change between different in-game music.
 
 - Hover function needs to be fully functional by next week
 
-- Presentation needs to be started and should contain sections for each member to add their contributions
+- Presentation needs to be started and should contain sections for each member to add their contributions.
+
 ## Sprint Review - Report on what has been done and how
-- Sound effects for the game have been implemented (By Zarin)
 
-- The player can now add all the buildings available (By Natalie)
-
-- Demolish building feature works (By Kyle)
-
-- Building placement no longer collides with open shop (By Natalie) 
-
-- Trees, Wind Turbines and Solar Panels can now be added to the screen (By Natalie)
-
-- Credits are fully functional and easy to read (By Natalie) 
-
-- Camera movement speed has increased and can go diagonally [by pressing two keys simultaneously] (By Kyle)
