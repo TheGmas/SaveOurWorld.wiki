@@ -188,5 +188,9 @@ Scrum Master: **Zarin Kamali**
 
 - In-game UI needs reworking to look more easier to read and view.
 
+- A highlight ghost model needs to be implemented and shown to the player when they selected a building.
+
+- Create a ending cutscene of the earth blowing up with UI implemented.
+
 ## Sprint Review - Report on what has been done and how
 
