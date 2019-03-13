@@ -8,12 +8,19 @@ These elements will explain the game mechanics and features in detail for their 
  
 ## Structures: Building City
 **House01/02/03** – Requires money: 20. Requires energy: 20. Produces money: 25. Production rate: every 5 seconds. Increase temperature: 1. Increase rate: every 10 seconds. Happiness gain: 0.1. Happiness increase rate: every 1 second.
+
 **Factory01/02** – Requires money: 25. Requires energy: 50. Produces energy: 75. Production rate: every 5 seconds. Increase temperature: 10. Increase rate: every 5 seconds.
+
 **Local Store** – Requires money: 125. Requires energy: 25. Produces money: 150. Production rate: every 7 seconds. Increase temperature: 3. Increase rate: every 10 seconds. Happiness gain: 0.5. Happiness increase rate: every 5 seconds.
+
 **Superstore** – Requires money: 250. Requires energy: 80. Produces money: 325. Production rate: every 11 seconds. Increase temperature: 6. Increase rate: every 8 seconds. Happiness gain: 1. Happiness increase rate: every 10 seconds.
+
 **Apartment** – Requires money: 275. Requires energy: 150. Produces money: 350. Production rate: every 12 seconds. Increases temperature: 8. Increases rate: every 7 seconds. Happiness gain: 2. Happiness increase rate: every 10 seconds.
+
 **Wind Turbine** – Requires money: 150. Produces energy: 150. Production rate: every 6 seconds. Reduce temperature: 9. Decrease rate: every 5 seconds.
+
 **Solar Panel** – Requires money: 35. Produces energy: 35. Production rate: every 3 seconds. Reduce temperature: 3. Decreases rate: every 6 seconds.
+
 **Tree01/02** – Requires money: 10. Reduce temperature: 1: Decreases rate: every 10 seconds. 
 
 # Player Gameplay Core Actions
