@@ -213,6 +213,6 @@ Scrum Master: **Zarin Kamali**
 
 - User testing has been completed. (By Natalie)
 
-- The Solar Panel bug was fixed and is facing the right position.
+- The Solar Panel bug was fixed and is facing the right position. (By Kyle)
 
-- The Earth model was textured in Blender and imported to Unity.
+- The Earth model was textured in Blender and imported to Unity. (By Kyle)
