@@ -218,3 +218,5 @@ Scrum Master: **Zarin Kamali**
 - The Earth model was textured in Blender and imported to Unity. (By Kyle)
 
 - Applied visual effects such as smoke and explosion in Unity. (By Kyle)
+
+- Apartment building model was cut by a 1/3 of it's width size in Blender and reimported to Unity. (By Kyle)
