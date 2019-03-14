@@ -219,4 +219,6 @@ Scrum Master: **Zarin Kamali**
 
 - Applied visual effects such as smoke and explosion in Unity. (By Kyle)
 
-- Apartment building model was cut by a 1/3 of it's width size in Blender and reimported to Unity. (By Kyle)
+- Apartment building model was cut by a 1/3 of its width size in Blender and reimported to Unity. (By Kyle)
+
+- UI bug when changing resolution sizes is fixed. (By Kyle)
