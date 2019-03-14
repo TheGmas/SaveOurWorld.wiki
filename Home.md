@@ -47,3 +47,6 @@ This section will include all of the high fidelity resources that have been crea
 
 ## Beta Version
 - Video Teaser: https://drive.google.com/file/d/1o4XFWIAfgXL2LYAbfrSYg-QlXe3Z66NR/view?usp=sharing
+
+## Design Choices
+- A description of all the designs for the UI including, typography and colour, can be viewed using the following link: https://drive.google.com/file/d/16vOiiJc36tuMEoa7rXkAcRcoGFzIph6q/view?usp=sharing
