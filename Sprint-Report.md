@@ -212,3 +212,7 @@ Scrum Master: **Zarin Kamali**
 - Fonts for how to play and fact panels are the same and easier to read on screen. (By Natalie)
 
 - User testing has been completed. (By Natalie)
+
+- The Solar Panel bug was fixed and is facing the right position.
+
+- The Earth model was textured in Blender and imported to Unity.
