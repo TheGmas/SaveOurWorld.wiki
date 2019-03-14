@@ -106,6 +106,8 @@ Scrum Master: **Sam Gittens**
 
 - Importing the UI from concept into Unity.
 
+- Creation of Earth image created in Illustrator to create a texture for earth sphere.
+
 - Import and implement the store UI, to make buildings appear when buttons are clicked.
 
 - Creating instructions screen for the player when a new game is clicked.
@@ -141,7 +143,11 @@ Scrum Master: **Sam Gittens**
 
 - The credits have been included in Illustrator and implemented in unity however it will be updated in the next sprint. (By Natalie)
 
+- An image of the world has been created in Illustrator that will be used as a texture for the end animation of world breaking up. (By Natalie)
+
 - It has been set up so that the buildings are now able to be built when the image of each building is clicked on. (By Natalie)
+
+- Hover over panels have been created to include information facts about global warming. (By Natalie)
 
 - Hills, Solar Panels and Supermarket has been created using Blender and implemented into Unity. (By Kyle)
 
@@ -176,6 +182,8 @@ Scrum Master: **Zarin Kamali**
 
 - Hover function needs to be fully functional by next week
 
+- User testing table needs creating and task needs completing. 
+
 - Presentation needs to be started and should contain sections for each member to add their contributions.
 
 - Apartment building needs to be cut and scale down to free up some space on the scene.
@@ -186,11 +194,21 @@ Scrum Master: **Zarin Kamali**
 
 - Apply trees in the main game scene with the option allowing them to be destroyed.
 
-- In-game UI needs reworking to look more easier to read and view.
+- In-game UI needs reworking to look easier to read and view.
 
 - A highlight ghost model needs to be implemented and shown to the player when they selected a building.
 
-- Create a ending cutscene of the earth blowing up with UI implemented.
+- Create an ending cutscene of the earth blowing up with UI implemented.
 
 ## Sprint Review - Report on what has been done and how
+- Main menu screen now has a functioning quit button (By Natalie)
 
+- A shop button has been created and coded to open the shop (By Natalie)
+
+- The numbers in the code for money and energy required have been changed to differ for each building. (By Natalie)
+
+- The price for each building has been implemented into the store UI (By Natalie)
+
+- Fonts for how to play and fact panels are the same and easier to read on screen. (By Natalie)
+
+- User testing has been completed. (By Natalie)
