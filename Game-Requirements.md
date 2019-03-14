@@ -1,20 +1,20 @@
-Functional and non-functional requirements using the MoSCoW technique.
+Functional and non-functional requirements using the MoSCoW technique. Text that is in bold in this section means they have been completed.
 
 ## Game Mechanics 
-- (M) _Road Building_: Make tiles of roads for the structures to be connected.
 - **(M) _Building Structures_: When the player opens his/her buy screen, he or she will be able to select one of the structures which would automatically attach to the mouse cursor. The player can only drop the structure if the location is suitable for it. If the LMB has been pressed, the structure would drop/spawn on the location that the cursor was facing.** (75% Completed. 25% needs to be optimised and improved.)
 - **(M) _Demolish Strutures_: If a building has been selected by the player, a UI will display the name and a trash bin to destroy the structure. When the trash bin icon has been clicked on, the structure will either disappear or explode from the game.** (75% Completed. 25% needs to be optimised and improved.)
 - **(M) _Grids_: This should allow cursor when a building has been selected to be snapping around the world as it moves. It will provide a fixed position that helps avoid colliding objects to each other.** (50% Completed. 50% needs to be optimised and adjusted.)
 - **(M) _Temperature_: When the earth gets warmer, the temperature will rise. This is caused by more factories and cities being built. If the player wants to reduce the heat, they will need to have more trees alive and build energy structures. Even if there are no factories, the earth will still heat up slowly when there are only a few energy structures.** (75% Completed. 25% needs to be optimised and adjusted.)
 - **(S) _Energy_: It will be consumed for powering the city and improve maintaining the health of the earth.** (75% Completed. 25% needs to be optimised and adjusted.)
 - **(S) _Money_: It will be used for spending products of buildings to increase the scale of the city and population.** (75% Completed. 25% needs to be optimised and adjusted.)
+- (S) _Road Building_: Make tiles of roads for the structures to be connected.
 - (S) _Random Fire_: Too much energy would cause the trees to be on fire.
 - (C) _Research_: For a player to increase money and better energy resources, an education building is required. This will allow the player to research from their incomes to improve the tech skills with better structure versions.
 - (C) _Extreme Events_: Heavy Wind, Rain or Sandstorms will be caused if the temperature is too high. This will be caused by Climate Change.
 - (C) _Sea Level Rises_: If the ocean of the sea rises higher, it will cause a flood on the city.
 
 ## User Interface
-- (M) _Inventory Screen_: Shows the player their progress and how much resources income they have. This can be money, energy, people and so on.
+- **(M) _Inventory Screen_: Shows the player their progress and how much resources income they have. This can be money, energy, people and so on.**
 - **(M) _Options to Buy screen_: The player can purchase additional buildings or wind turbines/solar panels to improve the environment.**
 - **(M) _Main Menu screen_: Displays new game, load game, options/settings and credit.** (50% Completed. 50% needs to be implemented and applied in Unity.)
 - **(M) _Settings screen_: Displays the keys the player can use and option to adjust the volume.**
@@ -40,8 +40,8 @@ Functional and non-functional requirements using the MoSCoW technique.
 - (C) _Cars_: To show life in the city.
 
 ## VFX
-- (C) _Smoke_: Applied on Factories producing smoke.
-- (C) _Explosion_: Applied on the world blowing up.
+- **(C) _Smoke_: Applied on Factories producing smoke.**
+- **(C) _Explosion_: Applied on the world blowing up.**
 
 ## Sound Effects
 - **(M) _Factories_: Loud noise sounding mechanical and lots of smoke to indicate the factory running at full capacity.**
@@ -57,5 +57,5 @@ Functional and non-functional requirements using the MoSCoW technique.
 - **(C) _Screaming People in Fear_: If the temperature is too high, the people will fear in panic.**
 
 ## Music
-- (S) _Introduction_: The music at the Menu screen as the opening theme of the game.
-- (S) _Main Music_: It will be a calm and atmospheric music to match the surroundings. This will make the game feel more casual and chilling towards the audience.
+- **(S) _Introduction_: The music at the Menu screen as the opening theme of the game.**
+- (S) _Main Music_: It should be calm and atmospheric music to match the surroundings. This will make the game feel more casual and chilling towards the audience.
