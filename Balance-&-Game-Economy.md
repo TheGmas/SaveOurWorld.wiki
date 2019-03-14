@@ -19,7 +19,7 @@ These elements will explain the game mechanics and features in detail for their 
 
 **Wind Turbine** – Requires money: 150. Produces energy: 75. Production rate: every 6 seconds. Reduce temperature: 9. Decrease rate: every 5 seconds.
 
-**Solar Panel** – Requires money: 35. Produces energy: 17. Production rate: every 3 seconds. Reduce temperature: 3. Decreases rate: every 6 seconds.
+**Solar Panel** – Requires money: 35. Produces energy: 10. Production rate: every 3 seconds. Reduce temperature: 3. Decreases rate: every 6 seconds.
 
 **Tree01/02** – Requires money: 10. Reduce temperature: 1: Decreases rate: every 10 seconds. 
 
