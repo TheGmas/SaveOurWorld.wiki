@@ -143,11 +143,11 @@ Scrum Master: **Sam Gittens**
 
 - The credits have been included in Illustrator and implemented in unity however it will be updated in the next sprint. (By Natalie)
 
-- An image of the world has been created in Illustrator that will be used as a texture for the end animation of world breaking up. (By Natalie)
+- An image of the world has been created in Illustrator that will be used as a texture for the end animation of the world breaking up. (By Natalie)
 
 - It has been set up so that the buildings are now able to be built when the image of each building is clicked on. (By Natalie)
 
-- Hover over panels have been created to include information facts about global warming. (By Natalie)
+- Hover over panels has been created to include information facts about global warming. (By Natalie)
 
 - Hills, Solar Panels and Supermarket has been created using Blender and implemented into Unity. (By Kyle)
 
@@ -216,3 +216,5 @@ Scrum Master: **Zarin Kamali**
 - The Solar Panel bug was fixed and is facing the right position. (By Kyle)
 
 - The Earth model was textured in Blender and imported to Unity. (By Kyle)
+
+- Applied visual effects such as smoke and explosion in Unity. (By Kyle)
