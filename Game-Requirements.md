@@ -58,4 +58,5 @@ Functional and non-functional requirements using the MoSCoW technique. Text that
 
 ## Music
 - **(S) _Introduction_: The music at the Menu screen as the opening theme of the game.**
-- (S) _Main Music_: It should be calm and atmospheric music to match the surroundings. This will make the game feel more casual and chilling towards the audience.
+- **(S) _Main Music_: It should be calm and atmospheric music to match the surroundings. This will make the game feel more casual and chilling towards the audience.**
+- **(S) _In-Game Music_: It should be calm and atmospheric music to match the surroundings. This will make the game feel more casual and chilling towards the audience.**
