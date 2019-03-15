@@ -50,3 +50,6 @@ This section will include all of the high fidelity resources that have been crea
 
 ## Design Choices
 - A description of all the designs for the UI including, typography and colour, can be viewed using the following link: https://drive.google.com/file/d/16vOiiJc36tuMEoa7rXkAcRcoGFzIph6q/view?usp=sharing
+
+## Presentation Powerpoint
+- https://docs.google.com/presentation/d/1I8wM__A_HQW10wPNLOrCveP9qYm1iz8qP7Je2FSx9S8/edit#slide=id.p4
