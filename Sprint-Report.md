@@ -223,12 +223,20 @@ Scrum Master: **Zarin Kamali**
 
 - UI bug when changing resolution sizes is fixed. (By Kyle)
 
--Fixed bug when placing down buildings from the shop. (By Sam)
+- Fixed bug when placing down buildings from the shop. (By Sam)
 
--Added transparent version of models after building is selected from shop but before placing. (By Sam)
+- Added transparent version of models after building is selected from shop but before placing. (By Sam)
 
--Allows player to right click to cancel placing building before it is placed. (By Sam)
+- Allows player to right click to cancel placing building before it is placed. (By Sam)
 
--Temperature and Happiness function fully implemented and works as intended. (By Sam)
+- Temperature and Happiness function fully implemented and works as intended. (By Sam)
 
--Game difficulty has been balanced to reasonable levels. (By Sam)
+- Game difficulty has been balanced to reasonable levels. (By Sam)
+
+- In-game music completed (By Zarin)
+
+- Other sounds such as screaming finalized (By Zarin)
+
+- Music loop fixed (By Zarin)
+
+- Presentation finalized and completed (By Zarin)
