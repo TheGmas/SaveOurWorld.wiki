@@ -222,3 +222,13 @@ Scrum Master: **Zarin Kamali**
 - Apartment building model was cut by a 1/3 of its width size in Blender and reimported to Unity. (By Kyle)
 
 - UI bug when changing resolution sizes is fixed. (By Kyle)
+
+-Fixed bug when placing down buildings from the shop. (By Sam)
+
+-Added transparent version of models after building is selected from shop but before placing. (By Sam)
+
+-Allows player to right click to cancel placing building before it is placed. (By Sam)
+
+-Temperature and Happiness function fully implemented and works as intended. (By Sam)
+
+-Game difficulty has been balanced to reasonable levels. (By Sam)
